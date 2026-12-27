@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — PlainDial</title>
+  <style>
+    :root { --bg: #F5F5F2; --card: #FFFFFF; --ink: #161618; --muted: #5C5C60; --line: #E0E0DC; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0B0B0C; --card: #141416; --ink: #EDEDEA; --muted: #98989D; --line: #262629; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+    .brand { font-size: 17px; font-weight: 600; color: var(--ink); text-decoration: none; font-family: ui-monospace, "SF Mono", Menlo, monospace; }
+    nav { display: flex; gap: 20px; font-size: 14px; }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover { color: var(--ink); }
+    h1 { font-size: 28px; margin: 36px 0 8px; letter-spacing: -0.02em; }
+    .updated { font-size: 13px; color: var(--muted); margin: 0 0 28px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; margin-bottom: 16px; }
+    h2 { font-size: 16px; margin: 0 0 8px; }
+    p { margin: 0 0 10px; font-size: 14.5px; color: var(--muted); }
+    p:last-child { margin-bottom: 0; }
+    a { color: var(--ink); }
+    footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    footer a { color: var(--muted); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">PlainDial</a>
+      <nav>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective date: December 27, 2026</p>
+
+      <div class="card">
+        <h2>Data Not Collected</h2>
+        <p>PlainDial does not collect, store, sell, or transmit personal data, usage analytics, or device identifiers to developer servers or third parties.</p>
+        <p>No account registration, email sign-in, or cloud login is required.</p>
+      </div>
+
+      <div class="card">
+        <h2>On-Device Storage &amp; App Group Sharing</h2>
+        <p>Your launcher menus, custom URL schemes, Shortcut names, appearance settings, and active Focus Filter preference are stored exclusively on your device inside the protected App Group container shared only between the PlainDial app and its WidgetKit extension.</p>
+        <p>Data leaves your device only when you explicitly export a JSON backup or wallpaper PNG using the iOS Share Sheet or Files picker.</p>
+      </div>
+
+      <div class="card">
+        <h2>Optional Photo Library Permission</h2>
+        <p>When you tap <strong>Save Matching Wallpaper</strong>, PlainDial requests add-only Photo Library access solely to write the generated solid-color PNG image. PlainDial never reads or browses your existing photos. You can also use <strong>Export PNG File</strong> without granting Photo Library access.</p>
+      </div>
+
+      <div class="card">
+        <h2>Purchases, Ads &amp; Tracking</h2>
+        <p>The optional one-time <strong>PlainDial Pro</strong> purchase is processed directly by Apple via StoreKit 2. We never see your payment details.</p>
+        <p>PlainDial contains zero advertising SDKs, tracking domains, or third-party analytics libraries.</p>
+      </div>
+
+      <div class="card">
+        <h2>Contact</h2>
+        <p>Questions about privacy? Email <a href="mailto:lql_studio@126.com">lql_studio@126.com</a>.</p>
+      </div>
+    </main>
+
+    <footer>
+      <a href="index.html">Home</a> · <a href="support.html">Support &amp; FAQ</a>
+    </footer>
+  </div>
+</body>
+</html>

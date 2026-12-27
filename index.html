@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PlainDial — Calm Text Launcher Widgets</title>
+  <style>
+    :root { --bg: #F5F5F2; --card: #FFFFFF; --ink: #161618; --muted: #5C5C60; --line: #E0E0DC; --pill: #1C1C1E; --pill-ink: #F5F5F2; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0B0B0C; --card: #141416; --ink: #EDEDEA; --muted: #98989D; --line: #262629; --pill: #EDEDEA; --pill-ink: #111113; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+    .brand { font-size: 17px; font-weight: 600; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; font-family: ui-monospace, "SF Mono", Menlo, monospace; }
+    nav { display: flex; gap: 20px; font-size: 14px; }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover { color: var(--ink); }
+    h1 { font-size: 32px; line-height: 1.2; letter-spacing: -0.02em; margin: 40px 0 12px; font-weight: 600; }
+    .lead { font-size: 16px; color: var(--muted); margin: 0 0 32px; max-width: 60ch; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 28px 0; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; }
+    .card h2 { font-size: 15px; margin: 0 0 6px; font-weight: 600; }
+    .card p { margin: 0; font-size: 14px; color: var(--muted); }
+    .pricing { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 24px; margin-top: 28px; }
+    .pricing h2 { font-size: 16px; margin: 0 0 8px; }
+    .pricing p { margin: 0 0 10px; font-size: 14px; color: var(--muted); }
+    .pricing p:last-child { margin-bottom: 0; }
+    .mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; }
+    footer { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--ink); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">PlainDial</a>
+      <nav>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>A quieter Home Screen in plain text.</h1>
+      <p class="lead">PlainDial replaces noisy icon grids with calm text launcher widgets designed natively for Light, Dark, Tinted, and Clear Glass appearances — completely offline, with no account and no subscription.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h2>Four-State Native Rendering</h2>
+          <p>True OLED black at night, calm paper by day, and transparent Tinted &amp; Clear Glass containers that never turn into solid white blocks.</p>
+        </div>
+        <div class="card">
+          <h2>Direct URL + Shortcuts Bridge</h2>
+          <p>Launch 35+ popular apps via direct URL schemes first, or bridge any unlisted, banking, Camera, or Settings app with a 1-step Apple Shortcut.</p>
+        </div>
+        <div class="card">
+          <h2>Scenario Menus &amp; Focus Filters</h2>
+          <p>Keep separate lists for Essential, Deep Work, and Bedtime. Swap Home Screen widgets automatically when an iOS Focus turns on.</p>
+        </div>
+        <div class="card">
+          <h2>Calm Dial Outer Screen Mode</h2>
+          <p>Turn a folded outer display — or any iPhone on your desk — into a monochrome text-only phone with only your chosen essentials.</p>
+        </div>
+      </div>
+
+      <div class="pricing">
+        <h2>Honest pricing. Zero subscription.</h2>
+        <p><strong>Free forever:</strong> 3 starter menus, unlimited custom URL and Shortcut entries, Focus Filter automation, Spacer and Clock widgets, Light / Dark / Tinted / Clear Glass support, and JSON backup import/export.</p>
+        <p><strong>PlainDial Pro ($4.99 once):</strong> Unlimited scenario menus (4+), custom themes and exact Light/Dark hex colors applied to widgets, Serif / Mono / Rounded typography and alignment, exact-hex solid wallpaper PNG export, and assigning a dedicated menu to Calm Dial.</p>
+      </div>
+    </main>
+
+    <footer>
+      <span>100% on-device · Zero tracking</span>
+      <span><a href="privacy.html">Privacy Policy</a> · <a href="support.html">Support &amp; FAQ</a> · <a href="mailto:lql_studio@126.com">lql_studio@126.com</a></span>
+    </footer>
+  </div>
+</body>
+</html>
